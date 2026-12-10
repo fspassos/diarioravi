@@ -16,10 +16,10 @@ Nesse ponto já dá para usar, só no aparelho.
 ## 2. Criar o Firebase (para a família)
 
 1. Entre em https://console.firebase.google.com com sua conta Google e clique em **Criar projeto**. Nome: `diario-ravi`. O Google Analytics não é necessário.
-2. **Contas da família** — no menu, *Build → Authentication → Começar*:
+2. **Contas da família** — no menu da esquerda, *Segurança → Authentication* (ou o link `https://console.firebase.google.com/project/SEU-PROJETO/authentication`) → *Vamos começar*:
    - Em *Método de login*, ative **E-mail/senha** e salve.
    - Na aba *Usuários*, clique em **Adicionar usuário** e crie uma conta para cada pessoa da família (e-mail + senha).
-3. **Banco de dados** — *Build → Firestore Database → Criar banco de dados*:
+3. **Banco de dados** — no menu da esquerda, *Firestore Database* (ou o link `https://console.firebase.google.com/project/SEU-PROJETO/firestore`) → *Criar banco de dados*:
    - Local: **southamerica-east1 (São Paulo)**.
    - Comece no **modo de produção**.
 4. **Regras** — ainda no Firestore, aba **Regras**: apague o que estiver lá, cole o conteúdo do arquivo `firestore.rules` desta pasta, troque os e-mails de exemplo pelos e-mails da família e clique em **Publicar**.
@@ -44,6 +44,8 @@ Nesse ponto já dá para usar, só no aparelho.
 9. Se você já tinha anotado coisas antes do Firebase, toque no **R** (canto de cima) → **Enviar para a nuvem**.
 
 O plano gratuito do Firebase (Spark) é suficiente para o uso da família.
+
+> **Não mexa em** *Usuários e permissões* nem em *Contas de serviço*: a família entra pelo Authentication, não como membro do projeto, e o app não precisa de nenhuma chave privada.
 
 ## Privacidade
 

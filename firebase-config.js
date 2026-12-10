@@ -1,20 +1,16 @@
 // ─────────────────────────────────────────────────────────────
-// Configuração do Firebase do Diário do Ravi
+// Configuração do Firebase do Diário do Ravi (projeto diarioravi)
 //
-// Enquanto estiver como null, o app funciona só neste aparelho
-// (os dados ficam guardados no próprio celular).
-//
-// Quando você criar o projeto no Firebase (veja o LEIA-ME.md),
-// troque o null pelo objeto que o Firebase te mostrar, assim:
-//
-// window.FIREBASE_CONFIG = {
-//   apiKey: "....",
-//   authDomain: "....firebaseapp.com",
-//   projectId: "....",
-//   storageBucket: "....",
-//   messagingSenderId: "....",
-//   appId: "...."
-// };
+// Estes dados só identificam o projeto; podem ficar no GitHub.
+// Quem protege os dados são o login e as regras do Firestore.
+// Ao atualizar o app no futuro, NÃO substitua este arquivo.
 // ─────────────────────────────────────────────────────────────
 
-window.FIREBASE_CONFIG = null;
+window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD33KuCKz278fzzB6HeJhKWy2rQMvuhVVg",
+  authDomain: "diarioravi.firebaseapp.com",
+  projectId: "diarioravi",
+  storageBucket: "diarioravi.firebasestorage.app",
+  messagingSenderId: "971001200792",
+  appId: "1:971001200792:web:b5af9215b7332e380e10ed"
+};
