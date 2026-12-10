@@ -1,0 +1,17 @@
+rules_version = '2';
+
+// Regras do banco do Diário do Ravi.
+// Só os e-mails da lista abaixo conseguem ler e escrever os dados da família.
+// Troque pelos e-mails reais (em letras minúsculas) e clique em Publicar.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /familias/ravi/{document=**} {
+      allow read, write: if request.auth != null
+        && request.auth.token.email in [
+          'seu-email@exemplo.com',
+          'email-da-familia@exemplo.com'
+        ];
+    }
+  }
+}
